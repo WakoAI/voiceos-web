@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.9.0 · GitHub preview
+## 0.9.0 · OS1
 
 - Rebuild the Node.js SDK around OS1. This is a breaking change from the 0.8 client.
 - Add typed HTTP predictions, binary WebSocket frames, 17 configurable actions and local motion interpolation.

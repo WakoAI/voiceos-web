@@ -10,10 +10,10 @@ Give **OS1** a screenshot and a command. Get back one proposed action in the scr
 
 ## Try it in 10 seconds
 
-Install the **0.9 GitHub preview** in your Node.js project with Node.js 22.12 or newer and Git. The npm release still serves the previous API.
+Run these commands in a Node.js project using Node.js 22.12 or newer. OS1 requires SDK version 0.9.0 or later.
 
 ```sh
-npm install github:WakoAI/voiceos-web
+npm install voiceos
 npx voiceos demo
 ```
 
