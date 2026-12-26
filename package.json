@@ -1,6 +1,6 @@
 {
   "name": "voiceos",
-  "version": "1.0.0",
+  "version": "0.9.0",
   "description": "The official OS1 SDK and CLI for Node.js. Turn screenshots and voice or text commands into computer actions.",
   "author": "WakoAI",
   "license": "MIT",
