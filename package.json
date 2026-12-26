@@ -1,38 +1,56 @@
 {
   "name": "voiceos",
-  "version": "0.8.14",
-  "description": "VoiceOS Web SDK",
+  "version": "1.0.0",
+  "description": "The official OS1 SDK and CLI for Node.js. Turn screenshots and voice or text commands into computer actions.",
   "author": "WakoAI",
+  "license": "MIT",
+  "homepage": "https://docs.voiceos.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/WakoAi/voiceos-web.git"
+    "url": "git+https://github.com/WakoAI/voiceos-web.git"
   },
+  "bugs": "https://github.com/WakoAI/voiceos-web/issues",
   "keywords": [
     "voiceos",
-    "wako",
-    "wakoai"
+    "os1",
+    "computer-use",
+    "voice",
+    "screenshots",
+    "websocket",
+    "sdk",
+    "cli"
   ],
-  "license": "MIT",
-  "main": "./dist/index.js",
-  "type": "commonjs",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
   "exports": {
     ".": {
-      "require": "./dist/index.js",
-      "types": "./dist/index.d.js"
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
     }
   },
-  "typings": "./dist/index.d.ts",
+  "bin": {
+    "voiceos": "./src/cli.js"
+  },
+  "files": [
+    "src/index.js",
+    "src/index.d.ts",
+    "src/cli.js",
+    "src/seat-map.png",
+    "CHANGELOG.md"
+  ],
   "scripts": {
-    "build": "tsc",
-    "prepare": "npm run build"
+    "test": "node --test tests/*.test.js && tsc --noEmit --types node --strict --module nodenext --target es2022 tests/types.ts",
+    "prepublishOnly": "npm test"
   },
   "dependencies": {
-    "es6-promise": "^4.2.4",
-    "url-parse": "^1.4.3",
-    "whatwg-fetch": "^3.0.0"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
-    "@types/url-parse": "1.4.4",
-    "typescript": "^4.0"
+    "@types/node": "^22.15.0",
+    "typescript": "~5.9.3"
   }
 }
